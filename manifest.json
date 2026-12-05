@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "channels": {
+    "dev": {
+      "version": "0.0.1",
+      "url": "https://github.com/shreyp2305/home-tv/releases/tag/v0.0.1",
+      "published": "2026-12-05T23:11:54Z"
+    }
+  }
+}
